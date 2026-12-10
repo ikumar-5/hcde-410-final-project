@@ -57,10 +57,10 @@ The code and text in this repository are released under the MIT License; see the
 ## 7. AI use
 Claude, an AI assistant made by Anthropic, was used in this project in three ways.
 
-1. **Understanding the scope of the data and what it shows.** Understanding the full extent of the CFPB Consumer Complaint Database and its monthly archive files are organized, what a complaint record contains (product and sub-product, issue, company, response, timeliness), and how complaints are reported by parent company.
+1. **Understanding the scope of the data and what it shows.** Claude helped explain the scope of the CFPB Consumer Complaint Database and what the data shows: how its monthly archive files are organized, what a complaint record contains (product and sub-product, issue, company, response, timeliness), how complaints are reported by parent company, and what the data can and cannot support.
 
 2. **Writing and debugging Python code, with heavy help on syntax.** Claude assisted with writing the code and also debugged the pandas code used to read the large CSV files in chunks, filter to the digital wallet sub-product, parse dates, remove duplicates, and build cross-tabulations. It also assisted in writing the code for the chi-square tests and Cramér's V (SciPy), the confidence intervals (statsmodels), and the matplotlib figures, and it explained and fixed error messages (for example, an index-alignment error when combining grouped counts and a variable that was undefined after restarting the notebook kernel).
 
 3. **Drafting markdown content, specifically syntax.** Claude helped with the markdown syntax used in the notebook cells, including headings, bulleted and nested lists, tables, bold and italic text, links, embedded images, and code formatting, and with how to separate markdown and code cells so each block displays correctly.
 
-4. **Research design support and drafting.** Claude also suggested options for robustness checks, helped summarize background sources, and produced draft wording for parts of the report, which was then reviewed and edited.
+4. **Research design support and drafting.** Claude also suggested options for sanity checks and robustness checks, helped summarize background sources.
