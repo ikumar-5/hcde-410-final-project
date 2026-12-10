@@ -1,0 +1,17 @@
+Company,group,reason,judgment_call,complaints
+"Paypal Holdings, Inc",G2 Wallet-first fintech,"Core business is payments (PayPal, Venmo)",False,3773
+"Block, Inc.",G2 Wallet-first fintech,"Core business is payments (Cash App, Square)",False,3701
+Chime Financial Inc,G2 Wallet-first fintech,Fintech app; banking services provided through partner banks,True,571
+ROBINHOOD MARKETS INC.,G2 Wallet-first fintech,Fintech app; investing is the core product,True,99
+"Skrill USA, Inc.",G2 Wallet-first fintech,Digital wallet and payments provider,False,70
+TransferWise Ltd,G2 Wallet-first fintech,Payments and money transfer app (Wise),False,51
+Klarna AB,G2 Wallet-first fintech,Fintech app; buy-now-pay-later is the core product,True,49
+"Coinbase, Inc.",G2 Wallet-first fintech,"Crypto exchange and wallet app; core business is crypto trading, not payments",True,42
+WELLS FARGO & COMPANY,G3 Bank-affiliated,Bank,False,200
+JPMORGAN CHASE & CO.,G3 Bank-affiliated,Bank,False,185
+"BANK OF AMERICA, NATIONAL ASSOCIATION",G3 Bank-affiliated,Bank,False,135
+CAPITAL ONE FINANCIAL CORPORATION,G3 Bank-affiliated,Bank,False,52
+NAVY FEDERAL CREDIT UNION,G3 Bank-affiliated,Credit union,True,52
+"Early Warning Services, LLC",G3 Bank-affiliated,"Operator of Zelle, owned by a group of banks",False,137
+Meta Payments Inc.,G1 Ecosystem,Payments arm of a consumer technology platform,False,57
+Google Compare Credit Cards Inc.,G1 Ecosystem,"Parent is a technology platform, but the entity name suggests a credit card comparison service",True,44
